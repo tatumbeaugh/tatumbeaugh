@@ -1,6 +1,7 @@
 # Hi there, I'm Tatum! 👋
 
-<img width="1936" height="920" alt="github-header-banner" src="https://github.com/user-attachments/assets/f7ef623e-bc63-4bf7-9517-7ba99e518421" />
+<img width="1936" height="920" alt="github-header-banner" src="<img width="1884" height="860" alt="image" src="https://github.com/user-attachments/assets/99421522-95a3-405e-af6f-e0948e15f5af" />
+ />
 
 ## About Me 🚀
 
